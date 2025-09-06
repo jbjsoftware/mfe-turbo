@@ -1,3 +1,14 @@
 packages:
-  - "apps/*"
-  - "packages/*"
+  - "src/apps/**"
+  - "src/packages/**"
+  - "src/modules/**"
+
+catalog:
+  react: ^19.1.1
+  react-dom: ^19.1.1
+  "@types/react": ^19.1.12
+  "@types/react-dom": ^19.1.9
+  "@tanstack/react-router": ^1.131.35
+  "@tanstack/react-router-devtools": ^1.131.35
+  "@tanstack/router-plugin": ^1.131.35
+  "@tanstack/virtual-file-routes": ^1.131.2

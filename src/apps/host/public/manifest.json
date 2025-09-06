@@ -1,0 +1,15 @@
+{
+  "remotes": [
+    {
+      "name": "dashboard",
+      "entry": "http://localhost:3001/remoteEntry.js",
+      "manifest": "http://localhost:3001/mf-manifest.json",
+      "metadata": {
+        "basePath": "/dashboard",
+        "exposes": {
+          "routes": "./remoteRoutes"
+        }
+      }
+    }
+  ]
+}
